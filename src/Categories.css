@@ -1,0 +1,87 @@
+/* Categories.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+.categories-wrapper {
+  width: 100%;
+  padding: 20px 120px 40px;
+}
+
+/* Main Heading */
+.main-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 30px;
+}
+
+/* Category Block */
+.category-section {
+  margin-bottom: 45px;
+}
+
+.category-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 28px;
+}
+
+/* 2 Columns */
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 120px;
+}
+
+/* Column */
+.category-column {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Items */
+.category-column p {
+  font-size: 16px;
+  color: #777;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.category-column p:hover {
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .categories-wrapper {
+    padding: 20px;
+  }
+
+  .main-heading {
+    font-size: 38px;
+  }
+
+  .category-section h2 {
+    font-size: 24px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .category-column p {
+    font-size: 18px;
+  }
+}

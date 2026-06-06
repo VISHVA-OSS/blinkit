@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Chicken, Meat & Fish",
+    "left": [
+      "Exotic Meat",
+      "Chicken",
+      "Sausage, Salami & Ham"
+    ],
+    "right": [
+      "Fish & Seafood",
+      "Mutton"
+    ]
+  },
+  {
+    "title": "Pet Care",
+    "left": [
+      "Dog Food & Treats",
+      "Pet Grooming & Accessories",
+      "Accessories & Other Supplies",
+      "Other Pet Supplies",
+      "Pet Litter"
+    ],
+    "right": [
+      "Cat Food & Treats",
+      "Cat Treats",
+      "Dog Treat",
+      "Pet Health & Supplements",
+      "Pet Toys"
+    ]
+  },
+  {
+    "title": "Baby Care",
+    "left": [
+      "Baby Diapers",
+      "Baby Wipes",
+      "Baby's Health & Safety Tools",
+      "Baby Gift Hampers",
+      "Baby Bathing Needs",
+      "Baby Food",
+      "Other Diapering Needs"
+    ],
+    "right": [
+      "Baby Feeding Needs",
+      "Hygiene",
+      "Oral & Nasal Care",
+      "Diapers & Wipes",
+      "Baby Skin & Hair Care",
+      "Mom Care",
+      "Nursing"
+    ]
+  },
+   {
+    "title": "Magazines",
+    "left": [
+      "Current Affairs & Business",
+      "Current Affairs Books",
+      "Lifestyle Books",
+      "Architecture Books"
+      
+    ],
+    "right": [
+      "Business Bookss",
+      "Children's Books",
+      "Hobby Books"
+    ]
+  },{
+    "title": "Sweet Tooth",
+    "left": [
+      "Flavoured Yogurts",
+      "Indian Sweets",
+      "Chocolate Packs",
+      "Candies & Gum",
+      "Cakes and Rolls",
+      "Filled Bars",
+      "Syrups"
+      
+    ],
+    "right": [
+      "Ice Cream & Frozen Dessert",
+      "Chocolates",
+      "Chocolate Syrup",
+      "Mouth Fresheners",
+      "Chocolate Bars",
+      "Wafer Chocolates"
+    ]
+  }
+]

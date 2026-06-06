@@ -1,0 +1,41 @@
+{
+  "title": "Rolling paper & tobacco",
+  "products": [
+    {
+      "id": 1,
+      "name": "Marko Rolling Paper with Filter - TRP Essentials",
+      "qty": "33 Sheets",
+      "price": 199,
+      "oldPrice": 150,
+      "discount": 20,
+      "image": "/images/image61.avif",
+      "time": "19 MINS"
+    },
+    {
+      "id": 2,
+      "name": "Slim & Long Smoking Filter with Holdie & Rolling Paper - Slimjim",
+      "qty": "100 pcs",
+      "price": 150,
+      "oldPrice":199,
+      "discount":24,
+      "image": "/images/image63.avif",
+      "time": "19 MINS"
+    },
+    {
+      "id": 3,
+      "name": "Small Metal Rolling Tray (Colour may Vary) - Stash Pro",
+      "qty": "1 pcs",
+      "price": 350,
+      "image": "/images/image64.avif",
+      "time": "19 MINS"
+    },
+    {
+      "id": 4,
+      "name": "Slim Holder - LIT",
+      "qty": " 1 pcs",
+      "price": 350,
+      "image": "/images/image69.avif",
+      "time": "19 MINS"
+    }
+  ]
+}

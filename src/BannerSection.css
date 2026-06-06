@@ -1,0 +1,72 @@
+.banner-card1 {
+  position: relative;
+  border-radius: 16px;
+  margin-top: 30px;
+  margin-left: 63px;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  overflow: hidden;
+  color: #000;
+  justify-content: center;
+}
+
+.banner-card2 {
+  position: relative;
+  border-radius: 16px;
+  margin-top: 30px;
+  margin-left: 12px;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  overflow: hidden;
+  color: #000;
+  justify-content: center;
+  right: 110px;
+}
+
+.banner-card3 {
+  position: relative;
+  border-radius: 16px;
+  margin-top: 30px;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  overflow: hidden;
+  color: #000;
+  justify-content: center;
+  right: 260px;
+}
+
+/* Image section */
+.banner-img {
+  position: absolute;
+  right: 10px;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 992px) {
+  .banner-card1,
+  .banner-card2,
+  .banner-card3 {
+    margin-left: 0;
+    margin-right: 0;
+    right: 0;
+    height: 160px;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 576px) {
+  .banner-card1,
+  .banner-card2,
+  .banner-card3 {
+    margin-left: 0;
+    margin-right: 0;
+    right: 0;
+    height: 140px;
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Candies & Gums",
+  "products": [
+    {
+      "id": 1,
+      "name": "Swad Aam Papad Candy",
+      "qty": "400 g",
+      "price": 399,
+      "oldPrice": 599,
+      "discount": 33,
+      "image": "/images/image76.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 2,
+      "name": "Swad Digestive Candy",
+      "qty": "2 x 50 tabs",
+      "price": 200,
+      "image": "/images/image77.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 3,
+      "name": "Swad Digestive Digestive Candy Jar",
+      "qty": "200 pcs",
+      "price": 399,
+      "oldPrice": 400,
+      "image": "/images/image78.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 4,
+      "name": "Swad Mixed Fruit Candy",
+      "qty": " 2 x 50 pcs",
+      "price": 200,
+      "image": "/images/image79.avif",
+      "time": "11 MINS"
+    }
+  ]
+}

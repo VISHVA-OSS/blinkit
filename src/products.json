@@ -1,0 +1,61 @@
+{
+  "title": "Cold Drinks & Juices",
+  "products": [
+    {
+      "id": 1,
+      "name": "Umami Brew Kokum Ginger Kombucha",
+      "qty": "250 ml",
+      "price": 155,
+      "oldPrice": 160,
+      "image": "/images/image70.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 2,
+      "name": "Fast&Up Reload Instant Energy & Electrolyte",
+      "qty": "20 tabs",
+      "price": 244,
+      "oldPrice": 265,
+      "discount": 7,
+      "image": "/images/image71.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 3,
+      "name": "MTR Badam Drink Mix",
+      "qty": "500 g",
+      "price": 268,
+      "oldPrice": 290,
+      "discount": 7,
+      "image": "/images/image72.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 4,
+      "name": "Fast&Up Nightout Instant Hangover",
+      "qty": "10 pcs",
+      "price": 296,
+      "oldPrice": 311,
+      "image": "/images/image73.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 5,
+      "name": "Kapiva Dia Free Herbal Juice",
+      "qty": "1 ltr",
+      "price": 562,
+      "image": "/images/image74.avif",
+      "time": "11 MINS"
+    },
+    {
+      "id": 6,
+      "name": "Supply6 Electrolyte (Watermelon)",
+      "qty": "18 pcs",
+      "price": 480,
+      "oldPrice": 535,
+      "discount": 10,
+      "image": "/images/image75.avif",
+      "time": "11 MINS"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Milk",
+      "image": "/images/image82.avif"
+    },
+    {
+      "id": 2,
+      "name": "Bread & Pav",
+      "image": "/images/image83.avif"
+    },
+    {
+      "id": 3,
+      "name": "Eggs",
+      "image": "/images/image84.avif"
+    },
+    {
+      "id": 4,
+      "name": "Kids Cereals",
+      "image": "/images/image85.avif"
+    },
+    {
+      "id": 5,
+      "name": "Muesli & Granola",
+      "image": "/images/image86.avif"
+    },
+    {
+      "id": 6,
+      "name": "Panner & Tofu",
+      "image": "/images/image87.avif"
+    }
+  ],
+
+  "products": {
+    "Milk": [
+      {
+        "id": 1,
+        "name": "Aavin Premium Cow Milk",
+        "qty": "500 ml",
+        "price": 22,
+        "image": "/images/image88.avif"
+      },
+      {
+        "id": 2,
+        "name": "Aavin Full Cream Milk",
+        "qty": "500 ml",
+        "price": 30,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40251220_1-aavin-full-cream-milk.jpg"
+      },
+      {
+        "id": 3,
+        "name": "Arokya Toned Milk",
+        "qty": "500 ml",
+        "price": 29,
+        "image": "https://www.bbassets.com/media/uploads/p/l/10000073_20-arokya-toned-milk.jpg"
+      },
+      {
+        "id": 4,
+        "name": "Amul Taaza Toned Milk",
+        "qty": "200 ml",
+        "price": 17,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40148714_6-amul-taaza-toned-fresh-milk.jpg"
+      },
+      {
+        "id": 5,
+        "name": "Amul Lactose Free Milk",
+        "qty": "250 ml",
+        "price": 26,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40148720_5-amul-lactose-free-milk.jpg"
+      },
+      {
+        "id": 6,
+        "name": "Nandini Goodlife Milk",
+        "qty": "500 ml",
+        "price": 35,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40136962_6-nandini-goodlife-toned-milk.jpg"
+      }
+    ],
+
+    "Eggs": [
+      {
+        "id": 7,
+        "name": "Farm Fresh Eggs",
+        "qty": "6 pcs",
+        "price": 48,
+        "image": "https://www.bbassets.com/media/uploads/p/l/10000093_15-fresho-farm-eggs.jpg"
+      },
+      {
+        "id": 8,
+        "name": "Brown Eggs",
+        "qty": "12 pcs",
+        "price": 96,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40072398_8-fresho-country-eggs.jpg"
+      }
+    ],
+
+    "Bread & Pav": [
+      {
+        "id": 9,
+        "name": "Milk Bread",
+        "qty": "400 g",
+        "price": 40,
+        "image": "https://www.bbassets.com/media/uploads/p/l/10000459_17-britannia-bread.jpg"
+      },
+      {
+        "id": 10,
+        "name": "Pav Bread",
+        "qty": "200 g",
+        "price": 35,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40037466_5-fresho-pav-bread.jpg"
+      }
+    ],
+
+    "Kids Cereals": [
+      {
+        "id": 11,
+        "name": "Corn Flakes",
+        "qty": "250 g",
+        "price": 125,
+        "image": "https://www.bbassets.com/media/uploads/p/l/40116189_7-kelloggs-corn-flakes.jpg"
+      }
+    ],
+
+    "Muesli & Granola": [
+      {
+        "id": 12,
+        "name": "Quaker Oats",
+        "qty": "1 kg",
+        "price": 185,
+        "image": "https://www.bbassets.com/media/uploads/p/l/10000406_13-quaker-oats.jpg"
+      }
+    ]
+  }
+}

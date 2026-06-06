@@ -1,0 +1,50 @@
+/* Banner.css */
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #2e7d32, #a5d6a7);
+  border-radius: 15px;
+  padding: 20px;
+  margin-left: 110px;
+  margin-right: 120px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Image */
+.banner-right img {
+  width: 85%;
+  margin-left: 150px;
+  border-radius: 10px;
+}
+
+/* ----------- Tablet ----------- */
+@media (max-width: 992px) {
+  .banner {
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 16px;
+  }
+
+  .banner-right img {
+    width: 90%;
+    margin-left: 50px;
+  }
+}
+
+/* ----------- Mobile ----------- */
+@media (max-width: 576px) {
+  .banner {
+    flex-direction: column;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 12px;
+  }
+
+  .banner-right img {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}

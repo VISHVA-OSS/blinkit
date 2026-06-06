@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Grocery & Kitchen",
+    "items": [
+      {
+        "name": "Vegetables & Fruits",
+        "image": "/images/image33.jpg"
+      },
+      {
+        "name": "Atta, Rice & Dal",
+        "image": "/images/image34.jpg"
+      },
+      {
+        "name": "Oil, Ghee & Masala",
+        "image": "/images/image35.jpg"
+      },
+      {
+        "name": "Dairy, Bread & Eggs",
+        "image": "/images/image36.jpg"
+      },
+      {
+        "name": "Bakery & Biscuits",
+        "image": "/images/image37.jpg"
+      },
+      {
+        "name": "Dry Fruits & Cereals",
+        "image": "/images/image38.jpg"
+      },
+      {
+        "name": "Chicken, Meat & Fish",
+        "image": "/images/image39.jpg"
+      },
+      {
+        "name": "Kitchenware & Appliances",
+        "image": "/images/image40.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Snacks & Drinks",
+    "items": [
+      {
+        "name": "Chips & Namkeen",
+        "image": "/images/image41.jpg"
+      },
+      {
+        "name": "Sweets & Chocolates",
+        "image": "/images/image42.jpg"
+      },
+      {
+        "name": "Drinks & Juices",
+        "image": "/images/image43.jpg"
+      },
+      {
+        "name": "Tea, Coffee & Milk Drinks",
+        "image": "/images/image44.jpg"
+      },
+      {
+        "name": "Instant Food",
+        "image": "/images/image45.jpg"
+      },
+      {
+        "name": "Sauces & Spreads",
+        "image": "/images/image46.jpg"
+      },
+      {
+        "name": "Paan Corner",
+        "image": "/images/image47.jpg"
+      },
+      {
+        "name": "Ice Creams & More",
+        "image": "/images/image48.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Beauty & Personal Care",
+    "items": [
+      {
+        "name": "Bath & Body",
+        "image": "/images/image49.jpg"
+      },
+      {
+        "name": "Hair",
+        "image": "/images/image50.jpg"
+      },
+      {
+        "name": "Skin & Face",
+        "image": "/images/image51.jpg"
+      },
+      {
+        "name": "Beauty & Cosmetics",
+        "image": "/images/image52.jpg"
+      },
+      {
+        "name": "Feminine Hygiene",
+        "image": "/images/image53.jpg"
+      },
+      {
+        "name": "Baby Care",
+        "image": "/images/image54.jpg"
+      },
+      {
+        "name": "Health & Pharma",
+        "image": "/images/image55.jpg"
+      },
+      {
+        "name": "Sexual Wellness",
+        "image": "/images/image56.jpg"
+      }
+    ]
+  },
+  {
+    "title": "Household Essentials",
+    "items": [
+      {
+        "name": "Home & Lifestyle",
+        "image": "/images/image57.jpg"
+      },
+      {
+        "name": "Cleaners & Repellents",
+        "image": "/images/image58.jpg"
+      },
+      {
+        "name": "Electronics",
+        "image": "/images/image59.jpg"
+      },
+      {
+        "name": "Stationery & Games",
+        "image": "/images/image60.jpg"
+      }
+    ]
+  }
+]
